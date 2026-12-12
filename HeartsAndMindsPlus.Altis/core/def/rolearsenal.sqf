@@ -36,13 +36,11 @@ roleArsenal = {
 	//Define the gear for each Role
 	    Private _DefaultGear = [
         //PRIMARY
-		"arifle_MX_F",
-		"arifle_MX_GL_F",
-		"arifle_SPAR_01_blk_F",
-		"arifle_SPAR_01_GL_blk_F",
+		
         //SECONDARY
-		"hgun_P07_F",
-		"ACE_VMH3",
+		"vn_m1911",
+		"vn_mx991_m1911",
+		"vn_m_machete_02",
 		//LAUNCHER
 		"launch_MRAWS_green_F",
 		"launch_NLAW_F",
