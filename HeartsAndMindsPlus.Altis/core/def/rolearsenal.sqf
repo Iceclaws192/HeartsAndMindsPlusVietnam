@@ -36,14 +36,30 @@ roleArsenal = {
 	//Define the gear for each Role
 	    Private _DefaultGear = [
         //PRIMARY
+		"vn_xm177e1", "vn_xm177e1_camo",
+		"vn_xm177", "vn_xm177_camo", "vn_xm177_fg", "vn_xm177_short",
+		"vn_xm177_stock", "vn_xm177_stock_camo",
+		"vn_xm177_xm148", "vn_xm177_xm148_camo",
+		"vn_xm16e1", "vn_xm16e1_xm148",
+		"vn_m16", "vn_m16_camo", "vn_m16_xm148",
+		"vn_m14", "vn_m14_camo", "vn_m40a1", "vn_m40a1_camo",
+		"vn_m1carbine", "vn_m1carbine_gl", "vn_m2carbine", "vn_m2carbine_gl",
+		"vn_type56",
+		"vn_m45", "vn_m45_camo", "vn_m45_fold",
+		"vn_l34a1", "vn_l34a1_f",
+		"vn_mat49", "vn_mat49_f",
+		"vn_m3a1", "vn_sten",
+		"vn_m1a1_tommy", "vn_m1a1_tommy_so",
+		"vn_m1897",
+		"vn_rpd_shorty", "vn_rpd_shorty_01",
+		"vn_m60", "vn_m60_shorty", "vn_m60_shorty_camo",
+		"vn_m79",
+
 		
         //SECONDARY
-		"vn_m1911",
-		"vn_mx991_m1911",
-		"vn_m_machete_02",
+		"vn_m1911", "vn_hp", "vn_mk22", "vn_welrod", "vn_ppk", "vn_m79_p",
 		//LAUNCHER
-		"launch_MRAWS_green_F",
-		"launch_NLAW_F",
+		"vn_m72", "vn_b40",
         //HELM
 		"H_HelmetB",
 		"H_HelmetB_camo",
